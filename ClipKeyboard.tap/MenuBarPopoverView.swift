@@ -165,7 +165,7 @@ struct MenuBarPopoverView: View {
             syncPrompt.refresh()
             DispatchQueue.main.async { searchFocused = true }
         }
-        .onChange(of: tabPreference.followsPhone) { _ in
+        .onChange(of: tabPreference.followsPhone) {
             // 구성이 바뀌면 탭 목록이 통째로 달라진다 — 첫 탭으로 옮기고 선택도 초기화.
             viewModel.selectedTab = viewModel.tabs.first ?? .all
             viewModel.selectedIndex = 0
@@ -205,7 +205,7 @@ struct MenuBarPopoverView: View {
             )
             .textFieldStyle(.plain)
             .focused($searchFocused)
-            .onChange(of: viewModel.searchText) { _ in
+            .onChange(of: viewModel.searchText) {
                 // 필터링되면 선택 인덱스를 0으로
                 viewModel.selectedIndex = 0
             }
@@ -298,7 +298,7 @@ struct MenuBarPopoverView: View {
             }
             // 행의 정체성이 메모 id 이므로 스크롤 목표도 같은 id 여야 한다.
             // (선택은 위치로 움직이지만 — ↑↓·⌘1~9 — 스크롤은 그 위치의 메모를 가리킨다)
-            .onChange(of: viewModel.selectedIndex) { newValue in
+            .onChange(of: viewModel.selectedIndex) { _, newValue in
                 let items = viewModel.filtered
                 guard items.indices.contains(newValue) else { return }
                 macWithAnimation(.linear(duration: 0.08)) {

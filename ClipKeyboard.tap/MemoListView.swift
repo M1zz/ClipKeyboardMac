@@ -159,7 +159,7 @@ struct MemoListView: View {
             // 목록이 그대로라, 창을 다시 띄울 때까지 "만든 단축어가 날아갔다"로 보인다.
             loadMemos()
         }
-        .onChange(of: tabPreference.followsPhone) { _ in
+        .onChange(of: tabPreference.followsPhone) {
             // 배너·환경설정에서 구성을 바꾸면 탭 목록이 통째로 달라진다 — 첫 탭으로 옮긴다.
             selectedTab = tabs.first ?? .all
         }

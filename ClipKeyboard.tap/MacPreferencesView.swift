@@ -70,7 +70,7 @@ struct MacPreferencesView: View {
 
             Section {
                 Toggle(NSLocalizedString("Launch at login", comment: "Prefs: launch at login"), isOn: $launchAtLogin)
-                    .onChange(of: launchAtLogin) { newValue in
+                    .onChange(of: launchAtLogin) { _, newValue in
                         setLaunchAtLogin(newValue)
                     }
                 Toggle(NSLocalizedString("Monitor clipboard in background", comment: "Prefs: clipboard monitoring"), isOn: $clipboardMonitoring)
@@ -407,7 +407,7 @@ struct MacPreferencesView: View {
             Section {
                 Toggle(NSLocalizedString("화면 위 가운데에 마우스를 올리면 열기", comment: "Prefs: open quick paste panel by hovering the notch / top center"),
                        isOn: $topEdgeTrigger)
-                    .onChange(of: topEdgeTrigger) { _ in
+                    .onChange(of: topEdgeTrigger) {
                         MacTopEdgeTrigger.shared.refresh()
                     }
             } footer: {

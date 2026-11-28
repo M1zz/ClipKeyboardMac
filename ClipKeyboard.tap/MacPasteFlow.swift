@@ -233,7 +233,7 @@ private struct StackPasteView: View {
                     }
                     .padding(MacSpacing.sm)
                 }
-                .onChange(of: current) { newValue in
+                .onChange(of: current) { _, newValue in
                     macWithAnimation(.easeOut(duration: 0.15)) { proxy.scrollTo(newValue, anchor: .center) }
                 }
                 .onAppear { proxy.scrollTo(current, anchor: .center) }
