@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0F852041383F69B6C71B995C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3D9FC317522844B6C36E9B7A /* PrivacyInfo.xcprivacy */; };
 		13D9AF3ED9CC12AB3FE8A3C5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1BCD3CBE05A8FAAF56059A6A /* Assets.xcassets */; };
 		17DC93EED0FD5E5F5FEE0B22 /* StorageFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5824F38E3712AFC7E28C423C /* StorageFile.swift */; };
 		185C80050E84B056C3FA1EDC /* SecureMemoCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D7F6E7609585B2B09E8030 /* SecureMemoCrypto.swift */; };
@@ -27,6 +28,7 @@
 		61452259913D6736BD13A8AD /* MacTemplateFillSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1F0B5BC71BA56275D0B7D2F /* MacTemplateFillSheet.swift */; };
 		6A09DFCA7ECB4ED786794C81 /* ClipKeyboardTapRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = C55C4C5A070E4552B3F30221 /* ClipKeyboardTapRoadmap.swift */; };
 		6A80519B01389BA0999E84CE /* MemoListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43B16AA18829D40F3D34C0C3 /* MemoListView.swift */; };
+		6B2F8D1EAC304F7B9D4E2C01 /* SunsetNotice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B2F8D1EAC304F7B9D4E2C02 /* SunsetNotice.swift */; };
 		6C16D269D206EDBDE5BD6CDD /* MacSecureAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675FEFABBF707DAC48E5DC46 /* MacSecureAccess.swift */; };
 		731EACC2BD79D8AD8C1FD38D /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C55EFED8CEE7715CF8F3688 /* AppGroup.swift */; };
 		78542E2B5801CE85DD78CA6D /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0D4886ABBFEB6EA3CE6D4E5 /* MenuBarPopoverView.swift */; };
@@ -50,7 +52,6 @@
 		CA7EG0R00000000000000B02 /* CategorySnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7EG0R00000000000000F02 /* CategorySnapshot.swift */; };
 		CKG00012F0000000000000001 /* CloudKitContainerGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CKG00022F0000000000000002 /* CloudKitContainerGate.swift */; };
 		D8206FB63739AFB31882706A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7271F30E7D05060B1C42D48E /* ContentView.swift */; };
-		6B2F8D1EAC304F7B9D4E2C01 /* SunsetNotice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B2F8D1EAC304F7B9D4E2C02 /* SunsetNotice.swift */; };
 		DF2935B8B734E7B7134A62C4 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = C13ECA2339D9B7376D4D6960 /* LeeoKit */; };
 		DF31A3D6B52A5BE814942C51 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 87D1CE6CB6C35EE73A1D01D6 /* InfoPlist.strings */; };
 		E38A0D1010E36B6B8F378C7F /* ClipKeyboard_macApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D314A4F6B4E1F7BA131DE8C0 /* ClipKeyboard_macApp.swift */; };
@@ -61,14 +62,14 @@
 		MACCATPREF00000000000B06 /* MacCategoryTabPreference.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACCATPREF00000000000F06 /* MacCategoryTabPreference.swift */; };
 		MACCATTAB0000000000000B04 /* MacCategoryTabs.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACCATTAB0000000000000F04 /* MacCategoryTabs.swift */; };
 		MACDEFKEY000000000000B05 /* MacDefaultsKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACDEFKEY000000000000F05 /* MacDefaultsKey.swift */; };
+		MACHANDOFF00000000000B01 /* MacHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACHANDOFF00000000000F01 /* MacHandoff.swift */; };
 		MACMEMOACTIONS0000000B08 /* MacMemoActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACMEMOACTIONS0000000F08 /* MacMemoActions.swift */; };
 		MACPASTEFLOW000000000B01 /* MacPasteFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACPASTEFLOW000000000F01 /* MacPasteFlow.swift */; };
+		MACPAYWALLVIEW000000B01 /* MacPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACPAYWALLVIEW000000F01 /* MacPaywallView.swift */; };
+		MACPLAN0000000000000B01 /* MacPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACPLAN0000000000000F01 /* MacPlan.swift */; };
 		MACSPOTLIT00000000000B01 /* MacSpotlightIndexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACSPOTLIT00000000000F01 /* MacSpotlightIndexer.swift */; };
 		MACSYNCDIAG000000000B01X /* MacSyncDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACSYNCDIAG000000000F01X /* MacSyncDiagnostics.swift */; };
 		MACSYNCPROMPT00000000B01 /* MacSyncPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACSYNCPROMPT00000000F01 /* MacSyncPrompt.swift */; };
-		MACPAYWALLVIEW000000B01 /* MacPaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACPAYWALLVIEW000000F01 /* MacPaywallView.swift */; };
-		MACPLAN0000000000000B01 /* MacPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACPLAN0000000000000F01 /* MacPlan.swift */; };
-		MACHANDOFF00000000000B01 /* MacHandoff.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACHANDOFF00000000000F01 /* MacHandoff.swift */; };
 		MACSYNCRESET00000000B01X /* MacSyncReset.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACSYNCRESET00000000F01X /* MacSyncReset.swift */; };
 		MACUSAGEREPORT0000000B01 /* MacUsageReporting.swift in Sources */ = {isa = PBXBuildFile; fileRef = MACUSAGEREPORT0000000F01 /* MacUsageReporting.swift */; };
 		MEMOEDITVIEW000000000B07 /* MemoEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = MEMOEDITVIEW000000000F07 /* MemoEditView.swift */; };
@@ -85,6 +86,7 @@
 		28BD1F084A2AED7850F8CDF5 /* ClipKeyboard.tap.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = ClipKeyboard.tap.entitlements; sourceTree = "<group>"; };
 		2C55EFED8CEE7715CF8F3688 /* AppGroup.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
 		3358EE221E408AB025F1BF04 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		3D9FC317522844B6C36E9B7A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		42ACA31211BCAC5CB2DEC3A5 /* ClipboardHistoryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipboardHistoryView.swift; sourceTree = "<group>"; };
 		43B16AA18829D40F3D34C0C3 /* MemoListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MemoListView.swift; sourceTree = "<group>"; };
 		4D8BE9C3A32B044F895D2F73 /* MemoSyncCore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MemoSyncCore.swift; sourceTree = "<group>"; };
@@ -95,9 +97,9 @@
 		58AA00000000000000000006 /* MacRecentClips.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacRecentClips.swift; sourceTree = "<group>"; };
 		675FEFABBF707DAC48E5DC46 /* MacSecureAccess.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacSecureAccess.swift; sourceTree = "<group>"; };
 		68B582B78619B4D53228F182 /* MacAccessibility.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacAccessibility.swift; sourceTree = "<group>"; };
+		6B2F8D1EAC304F7B9D4E2C02 /* SunsetNotice.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunsetNotice.swift; sourceTree = "<group>"; };
 		70498394D673D364C09E4E57 /* MacPreferencesView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacPreferencesView.swift; sourceTree = "<group>"; };
 		7271F30E7D05060B1C42D48E /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		6B2F8D1EAC304F7B9D4E2C02 /* SunsetNotice.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SunsetNotice.swift; sourceTree = "<group>"; };
 		8C81B85D608D7A57A5D8739F /* MemoSyncEngine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MemoSyncEngine.swift; sourceTree = "<group>"; };
 		8E307EF1A65000000000F003 /* RemoteFlagsService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RemoteFlagsService.swift; sourceTree = "<group>"; };
 		9270D7D17DB60EE8FCA1E6D0 /* ClipKeyboardTapSpec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipKeyboardTapSpec.swift; sourceTree = "<group>"; };
@@ -154,15 +156,15 @@
 		MACCATPREF00000000000F06 /* MacCategoryTabPreference.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacCategoryTabPreference.swift; sourceTree = "<group>"; };
 		MACCATTAB0000000000000F04 /* MacCategoryTabs.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacCategoryTabs.swift; sourceTree = "<group>"; };
 		MACDEFKEY000000000000F05 /* MacDefaultsKey.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacDefaultsKey.swift; sourceTree = "<group>"; };
+		MACHANDOFF00000000000F01 /* MacHandoff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacHandoff.swift; sourceTree = "<group>"; };
 		MACMEMOACTIONS0000000F08 /* MacMemoActions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacMemoActions.swift; sourceTree = "<group>"; };
 		MACPASTEFLOW000000000F01 /* MacPasteFlow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacPasteFlow.swift; sourceTree = "<group>"; };
-		MACSPOTLIT00000000000F01 /* MacSpotlightIndexer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacSpotlightIndexer.swift; sourceTree = "<group>"; };
-		MACSYNCDIAG000000000F01X /* MacSyncDiagnostics.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacSyncDiagnostics.swift; sourceTree = "<group>"; };
-		MACSTOREKITCONFIG0000F01 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
-		MACSYNCPROMPT00000000F01 /* MacSyncPrompt.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacSyncPrompt.swift; sourceTree = "<group>"; };
 		MACPAYWALLVIEW000000F01 /* MacPaywallView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacPaywallView.swift; sourceTree = "<group>"; };
-		MACHANDOFF00000000000F01 /* MacHandoff.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacHandoff.swift; sourceTree = "<group>"; };
 		MACPLAN0000000000000F01 /* MacPlan.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacPlan.swift; sourceTree = "<group>"; };
+		MACSPOTLIT00000000000F01 /* MacSpotlightIndexer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacSpotlightIndexer.swift; sourceTree = "<group>"; };
+		MACSTOREKITCONFIG0000F01 /* Products.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Products.storekit; sourceTree = "<group>"; };
+		MACSYNCDIAG000000000F01X /* MacSyncDiagnostics.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacSyncDiagnostics.swift; sourceTree = "<group>"; };
+		MACSYNCPROMPT00000000F01 /* MacSyncPrompt.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacSyncPrompt.swift; sourceTree = "<group>"; };
 		MACSYNCRESET00000000F01X /* MacSyncReset.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacSyncReset.swift; sourceTree = "<group>"; };
 		MACUSAGEREPORT0000000F01 /* MacUsageReporting.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MacUsageReporting.swift; sourceTree = "<group>"; };
 		MEMOEDITVIEW000000000F07 /* MemoEditView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MemoEditView.swift; sourceTree = "<group>"; };
@@ -291,6 +293,7 @@
 				C55C4C5A070E4552B3F30221 /* ClipKeyboardTapRoadmap.swift */,
 				E6C23BE5589AB860F8E45C9E /* MacClipMemoIntents.swift */,
 				C3B328568E7877AD08881D2A /* AppShortcuts.xcstrings */,
+				3D9FC317522844B6C36E9B7A /* PrivacyInfo.xcprivacy */,
 			);
 			path = ClipKeyboard.tap;
 			sourceTree = "<group>";
@@ -387,6 +390,7 @@
 				DF31A3D6B52A5BE814942C51 /* InfoPlist.strings in Resources */,
 				C572F383D90B7F7D7BF3ED50 /* Localizable.xcstrings in Resources */,
 				A7B92F8DFB9CE5D6A3E142F7 /* AppShortcuts.xcstrings in Resources */,
+				0F852041383F69B6C71B995C /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
