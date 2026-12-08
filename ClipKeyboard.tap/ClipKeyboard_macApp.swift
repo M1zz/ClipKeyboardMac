@@ -80,6 +80,10 @@ struct ClipKeyboard_macApp: App {
 
 // App Delegate
 class AppDelegate: NSObject, NSApplicationDelegate {
+    /// 켜다가 죽은 실행을 센다 — 맥의 크래시 신호. LeeoKit 의 MetricKit 진단(LeeoDiagnostics)은 맥에서 비어 있다.
+    /// 끝나지 못한 실행은 다음에 켤 때 허브로 `launch_incomplete:mac` 이벤트가 된다 (→ MacUsageReporting.reportLaunch).
+    static let launchGuard = LeeoCrashLoopGuard(name: "mac", defaults: .standard)
+
     func applicationDidFinishLaunching(_ notification: Notification) {
         #if DEBUG
         // 스토어 스크린샷 촬영 — iCloud·통계·클립보드 감시를 하나도 세우지 않고 화면 하나만 연다.
@@ -94,6 +98,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         //    (엔진이 서면 옛 기억이 되살아난다 - MacSyncReset 주석).
         let didReset = MacSyncReset.applyPendingResetIfNeeded()
         AppLog.info(.launch, "시작 (reset 적용=\(didReset))")
+
+        // 켜는 중 표식 — 3초 살아 있으면 성공으로 지운다. 죽으면 남아서 다음 실행이 센다.
+        Self.launchGuard.beginLaunch()
+        Self.launchGuard.markLaunchSucceededAfterSurvivalDelay()
 
         // LeeoKit 사용량 트래커 — 리뷰 요청 게이팅에 쓰인다.
         _ = LeeoEngagement.shared.registerLaunch()
@@ -219,6 +227,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     func applicationWillTerminate(_ notification: Notification) {
+        // 켜자마자 끈 것은 죽은 것이 아니다.
+        Self.launchGuard.markLaunchSucceeded()
         // 끄기 전 설정이 마지막으로 넘어가게.
         MacHandoff.write(paid: MacPlan.shared.isPaidDownloadOwner)
         print("🛑 [APP] 앱 종료 중...")

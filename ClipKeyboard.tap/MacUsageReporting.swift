@@ -52,8 +52,11 @@ enum MacUsageReporting {
     static func reportLaunch() {
         guard isReportingAllowed else { return }
         let metrics = currentMetrics()
+        let reporter = Self.reporter
         Task(priority: .utility) {
             await reporter.report(metrics: metrics)
+            // 지난번에 켜다가 죽은 실행이 있으면 함께 알린다 (맥의 크래시 신호, → AppDelegate.launchGuard)
+            await AppDelegate.launchGuard.reportIncompleteLaunches(to: reporter)
         }
         record(event: appOpenEvent, minInterval: 20 * 3600, countsAsEngagement: false)
     }

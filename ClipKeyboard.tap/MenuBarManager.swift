@@ -81,7 +81,11 @@ class MenuBarManager: NSObject {
             self?.closePopover()
         })
         // 개발자가 보낸 의견에 답장하면, 팝오버를 열 때 답장을 시트로 보여 준다 (LeeoKit).
-        return NSHostingController(rootView: rootView.leeoFeedbackReplyNotice(ClipKeyboardTapSpec.self))
+        // 단축어를 여러 번 붙여넣은 사람에게는 즐겁게 쓰는지 한 번 묻는다 (만족 → 리뷰, 아쉬움 → 의견).
+        //   근거(긍정 행동)는 MacUsageReporting.record 가 센다.
+        return NSHostingController(rootView: rootView
+            .leeoFeedbackReplyNotice(ClipKeyboardTapSpec.self)
+            .leeoSatisfactionCheck(ClipKeyboardTapSpec.self))
     }
 
     /// 팝오버 밖 클릭 감지 → 자동 닫기 (behavior .transient로도 처리되지만 보조).
