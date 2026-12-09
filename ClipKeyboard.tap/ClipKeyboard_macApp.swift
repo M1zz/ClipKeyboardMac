@@ -257,7 +257,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 #if DEBUG
 /// 앱스토어 스크린샷 촬영 모드 (Debug 빌드에만 있다).
 ///
-///     ClipKeyboard.tap -ClipShotScreen panel|popover|list|clipboard|prefs|backup [-ClipShotSize 460x530]
+///     ClipKeyboard.tap -ClipShotScreen panel|popover|list|clipboard|prefs|backup [-ClipShotSize 460x530] [-ClipShotAppearance dark|light]
 ///                      -ClipShotDemoMemos '<json>' -ClipShotDemoClips '<json>' …
 ///
 /// 단축어·클립보드 기록은 실행 인자(`-ClipShotDemoMemos` · `-ClipShotDemoClips`)로 받은 데모를 보여 주고
@@ -281,6 +281,12 @@ enum MacShotMode {
     @MainActor
     static func launch() {
         NSApp.setActivationPolicy(.accessory)
+        // `-ClipShotAppearance dark|light` — 기기 설정을 건드리지 않고 이 앱만 어둡게 · 밝게 찍는다.
+        switch UserDefaults.standard.string(forKey: "ClipShotAppearance") {
+        case "dark": NSApp.appearance = NSAppearance(named: .darkAqua)
+        case "light": NSApp.appearance = NSAppearance(named: .aqua)
+        default: break
+        }
         MenuBarManager.shared.setupMenuBar()
         _ = WindowManager.shared
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {

@@ -206,8 +206,8 @@ struct MemoAddView: View {
                         .font(MacFont.body)
                         .padding(.horizontal, MacSpacing.lg)
                         .padding(.vertical, MacSpacing.md)
-                        .background(.black.opacity(0.8), in: Capsule())
-                        .foregroundStyle(.white)
+                        .background(MacColor.toastFill, in: Capsule())
+                        .foregroundStyle(MacColor.toastText)
                         .padding(.bottom, MacSpacing.xl)
                         .transition(MacMotion.toast)
                 }

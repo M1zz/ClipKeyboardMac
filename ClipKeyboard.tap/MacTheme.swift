@@ -64,6 +64,10 @@ enum MacColor {
     static let selection = Color.accentColor.opacity(0.15)
     /// 얇은 테두리
     static let border = Color.primary.opacity(0.08)
+    /// 알림 토스트 바탕 · 글자 — 창과 반대 밝기로 띄운다(밝은 창엔 검은 캡슐, 어두운 창엔 밝은 캡슐).
+    /// 값은 Assets 의 ToastFill · ToastText(라이트 · 다크 짝).
+    static let toastFill = Color("ToastFill")
+    static let toastText = Color("ToastText")
 }
 
 extension View {
